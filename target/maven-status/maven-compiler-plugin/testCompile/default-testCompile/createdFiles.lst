@@ -1,0 +1,15 @@
+com\example\base\BaseMobileTest.class
+com\example\pages\mobile\WikiArticleMobilePage.class
+com\example\tests\mobile\WikipediaMobileTests.class
+com\example\pages\mobile\WikiWelcomeScreen.class
+com\example\pages\mobile\WikiOnboardingMobilePage.class
+com\example\pages\web\WikiArticleWebPage.class
+com\example\pages\mobile\BaseMobilePage.class
+com\example\pages\mobile\WikiMainScreen.class
+com\example\pages\mobile\WikiSearchMobilePage.class
+com\example\pages\mobile\WikiArticleScreen.class
+com\example\pages\web\WikiMainWebPage.class
+com\example\tests\mobile\BaseMobileTest.class
+com\example\base\BaseWebTest.class
+com\example\tests\web\WikipediaWebTests.class
+com\example\pages\mobile\WikiMainMobilePage.class
